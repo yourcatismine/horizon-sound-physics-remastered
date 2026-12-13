@@ -2,9 +2,9 @@
 
 A Rust port of [Sound Physics Remastered](https://github.com/henkelmax/Sound-Physics-Remastered) (henkelmax, GPL-3.0-only) for the Horizon client. Port repo: `Sparticle62ops/horizon-sound-physics-remastered`; master copy in `horizon-modport/ports/sound-physics-remastered`.
 
-## Version 1.0.1
+## Version 1.0.2
 - Targets the signed Horizon Nightly `11cd443` (2026-12-06), with Mixins pin `e59da9094f0c2fdda6c627fe9eff22dec6a906f0`.
-- Horizon now provides the `play_sound` hook for changing sound volume or pitch. This package still contains only the pure physics slice; no sound effects are applied yet, and Horizon does not expose reverb/DSP mixing.
+- Horizon now provides the `play_sound` hook for changing sound volume or pitch. Adds a delayed, quieter, slightly lower-pitched repeat to positional sounds as a lightweight echo approximation. Horizon does not currently expose native reverb/DSP mixing, and this release does not yet detect cave boundaries, so echoes can also be heard outdoors.
 
 ## Status
 - Slice 1: the pure sound physics (per-block sound materials, direct-path occlusion raymarching, distance falloff, raytraced reverb estimation). 10/10 tests, run from the package.

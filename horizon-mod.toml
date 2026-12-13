@@ -1,6 +1,6 @@
 id = "sound_physics_remastered"
 name = "sound_physics_remastered"
-version = "1.0.1"
+version = "1.0.2"
 description = "Sound physics slice of [Sound Physics Remastered](https://github.com/henkelmax/Sound-Physics-Remastered) (henkelmax, GPL-3.0-only) for the Horizon client: per-block sound materials, direct-path occlusion raymarching, distance falloff and raytraced reverb estimation.\n\n## Status\n- Slice 1 provides the pure sound physics. The `play_sound` hook is now available in Horizon but is not wired to the physics in this release, so players still hear no effect. The hook can adjust volume and pitch; the current API does not expose reverb/DSP mixing.\n\nPinned to Horizon Nightly 11cd4438f756aa5ed1fb90802dfde0cf7a9e38be and horizon-mixins e59da9094f0c2fdda6c627fe9eff22dec6a906f0.\n\nLicence: GPL-3.0-only, carrying upstream's license and credit. Source: https://github.com/Sparticle62ops/horizon-sound-physics-remastered\n"
 authors = ["henkelmax", "sparticle"]
 api = "0.2"
